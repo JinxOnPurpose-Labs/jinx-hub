@@ -1,0 +1,21 @@
+{
+  "retrievedAtUtc": "2026-12-19T23:35:11.367583+00:00",
+  "assets": [
+    {
+      "file": "mana.css",
+      "source": "https://www.messagekit.app/mana.css",
+      "sha256": "c1f07d8de47c0eefa7f7d3e0a7e0caac248432a76932e8b4bb93651205d78112",
+      "bytes": 170899
+    },
+    {
+      "file": "mana.js",
+      "source": "https://www.messagekit.app/mana.js",
+      "sha256": "1eee62ca49b817bcfbd02bf198eef6ac3a0d99fad4896c879ae31d85987120e6",
+      "bytes": 62591
+    }
+  ],
+  "purpose": "Vendor-published website embedding CSS and optional local interaction JS; no execution during acquisition.",
+  "attribution": "Mana CSS/optional JavaScript by MessageKit/Buape. Original published integration header retained. System fonts only; no mana-font.css.",
+  "integrationReference": "https://www.messagekit.app/mana-css-demo.html",
+  "reuseBasis": "Published standalone integration header/reference instruct loading mana.css and optional mana.js in a .mkdc wrapper. No SPDX identifier is asserted; upstream rights remain with their authors."
+}

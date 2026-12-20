@@ -1,0 +1,5 @@
+# Third-party presentation assets
+
+`public/labs/vendor/mana.css` and `mana.js` were retrieved from the vendor-published standalone assets at https://www.messagekit.app/mana.css and https://www.messagekit.app/mana.js on2026-12-19. Integration follows the published [Mana reference](https://www.messagekit.app/mana-css-demo.html) and mana.js integration header: load standalone CSS/optional JS and use a `.mkdc` wrapper. Original headers retained; no editor application cloned. Mana is credited to MessageKit/Buape. No SPDX license identifier is asserted where none is supplied in these assets. Rights remain with the upstream authors. Public exact URLs/byte sizes/SHA256 pins are in `public/labs/vendor/provenance.json`. No runtime vendor requests, fonts or analytics.
+
+The lab is an independent Jinx project, not Discord or MessageKit. Its parser, validators and rendering adapter are local project code. Current official Discord reference/message docs were checked2026-12-19; the preview is a conservative documented subset, not a server acceptance oracle.

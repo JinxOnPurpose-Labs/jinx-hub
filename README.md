@@ -52,3 +52,12 @@ cf deploy --prebuilt --mode production --no-provision
 ```
 
 Do not enable CI auto-deployment without explicit authorization. Keep account IDs and credentials in the operator environment, never Git. Keep the public asset allowlist and pin/digest checks intact. Confirm deployment/version and hostname ownership before retrying a failed/ambiguous upload. After release, check actual HTTPS root, slash redirect, module MIME/bytes, CSP, unknown-path 404, project source revision and desktop/mobile game behavior. Provider certificate activation may take time; do not call it live merely because upload succeeded. Roll back with an intentional new forward source/deployment restoring a known-good pin, never a force push. Retain issues, branches and test/deployment evidence.
+
+## Jinx Lab
+[Open Jinx Lab](https://jinx.xanderxx.xyz/labs/): structured feature/bug/project briefs, bounded JSON/text/dedup/CSV utilities, and a local Discord-message subset validator/preview, plus three labelled recorded synthetic walkthroughs. No live AI, accounts, backend, uploads, analytics or saved tool inputs. Inputs stay in browser RAM; selected downloads/clipboard are user-controlled. Hosting can retain normal page logs. All forms block native submission, all imported previews render text safely, external media never auto-loads, and exports disable mentions.
+
+File inputs:64KiB, JSON depth20/10,000nodes, diff400lines/side, CSV2,000rows/100headers. CSV preserves strings/leading zeros/Unicode/quoted newlines; JSON→CSV accepts matching string-only records. Optional (default-on) spreadsheet-safe export prefixes formula-like cells/headers. Spreadsheet import may still reinterpret identifiers. No universal spreadsheet or MessageKit project converter.
+
+Preview supports legacy content/rich embeds/action rows and V2 types1/2/3/9/10/14/17 (button section accessory only, locally max10 children/container). Unknown fields/types and unsafe URLs are errors. Literal Markdown is not a pixel-exact Discord renderer; validation cannot promise API acceptance or link reachability. Buttons/selects simulate locally, including link buttons. See the in-app coverage disclosure and official [Discord reference](https://docs.discord.com/developers/components/reference).
+
+Local vendored [Mana](https://www.messagekit.app/mana-css-demo.html) by MessageKit/Buape handles presentation/optional events only. Processing is our own code. See [third-party provenance](THIRD_PARTY.md). Pocket Wild’s exact seven pinned assets, origins, saves and snapshots remain unchanged.
