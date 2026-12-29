@@ -4,7 +4,7 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 export const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-export async function build(output=path.join(root,'dist')){
+export const build=async(output=path.join(root,'dist'))=>{
  const {pocketWild:p}=JSON.parse(await fs.readFile(path.join(root,'projects.json'),'utf8'));
  if(p.repository!=='JinxOnPurpose-Labs/pocket-wild'||!/^[a-f0-9]{40}$/.test(p.revision))throw Error('Invalid project identity/revision');
  const source=path.resolve(process.env.POCKET_WILD_DIR||path.join(root,'../pocket-wild'));
@@ -22,5 +22,5 @@ export async function build(output=path.join(root,'dist')){
  for(const [file,bytes]of game){const dest=path.join(output,'pocket-wild',file);await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,bytes);}
  await fs.writeFile(path.join(output,'projects.json'),JSON.stringify({pocketWild:{repository:p.repository,revision:p.revision,url:'/pocket-wild/'}},null,2)+'\n');
  return output;
-}
+};
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){console.log(await build());}
